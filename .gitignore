@@ -1,0 +1,23 @@
+# Virtual environments
+venv/
+env/
+.env/
+.venv/
+
+# Data files (exceed GitHub size limits)
+data/
+*.csv
+*.txt
+*.zip
+*.tar.gz
+
+# Python Cache
+__pycache__/
+*.py[cod]
+
+# IDEs
+.vscode/
+.idea/
+
+# macOS
+.DS_Store

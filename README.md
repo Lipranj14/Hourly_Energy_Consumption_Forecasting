@@ -8,6 +8,9 @@ The dataset contains over 2 million records (minute-resolution measurements gath
 
 The goal of this project is to build a time-series forecasting model using Scikit-Learn and XGBoost regressors to predict the total energy usage (`Global_active_power`) for the *next* hour. This is achieved by creating rolling window features, finding lagged variables, and extracting meaningful date-time properties from the data.
 
+<img width="1880" height="1074" alt="image" src="https://github.com/user-attachments/assets/7fd77f65-d55a-44fc-9e80-8ef1f843c5f8" />
+<img width="1514" height="894" alt="image" src="https://github.com/user-attachments/assets/13a86b92-f1bd-4831-af45-debe35ab9168" />
+
 ## Technologies Used
 
 *   **Python 3.9+**
